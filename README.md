@@ -39,6 +39,22 @@ Hi, I'm Efe Orhan! 👋
 
 ---
 
+### 🗂️ Projects
+
+**[SkillBridge](https://github.com/Nurasln/skillbridge)**: Explainable CV–job matching for students *(SWE015 – Large Language Models, team of 7)*
+
+Ranks job postings for a CV with BM25, Sentence-BERT + FAISS and a cross-encoder reranker fused by RRF, and explains each match with the Gemini API.
+
+* **My role – Evaluation & Testing:** wrote the evaluation module (Hit@k, Recall@k, MRR, latency and API cost benchmarks) with unit tests, labelled part of the human gold test set, ran all measurements and wrote the results, limitations and failure analysis of the report.
+* **Tech:** Python, PyTorch, Sentence-Transformers, FAISS, rank-bm25, Gemini API, Streamlit, pytest
+
+**[Small Business Inventory and Order Tracking](https://github.com/ErenACR17/swe307-stock-tracker)**: Stock, supplier and purchase-order tracking web app *(SWE307 – Software Systems Analysis and Design, team project)*
+
+* **My role – Business Analyst:** problem definition, scope and stakeholders, fact-finding (survey), functional and non-functional requirements, use cases and user stories, literature review; fishbone and use case diagrams; demo data seed script and printable QR labels.
+* **Tech:** React, Node.js / Express, Prisma, PostgreSQL
+
+---
+
 ### 📊 My Coding Activities
 
 <p align="center">
