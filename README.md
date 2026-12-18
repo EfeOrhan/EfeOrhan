@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Efe Orhan**! 👋
+Hi, I'm **Efe Orhan**! 👋<br>
 🎓 Software Engineering Student at **İstinye University** 🚀 Improving myself step by step to become a professional developer.
 
 - 💻 Currently focusing on **Python, SQL, and Web Development**.
