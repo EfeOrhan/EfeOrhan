@@ -53,36 +53,12 @@
 </picture>
 
 <p>
-<a href="https://github.com/Nurasln/skillbridge">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-skillbridge.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-skillbridge.svg">
-  <img src="./assets/dark/card-skillbridge.svg" alt="SkillBridge" width="49%">
-</picture>
-</a>
-<a href="https://github.com/EfeOrhan/chat-moderation">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-chat-moderation.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-chat-moderation.svg">
-  <img src="./assets/dark/card-chat-moderation.svg" alt="Real-time chat moderation" width="49%">
-</picture>
-</a>
+<a href="https://github.com/Nurasln/skillbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-skillbridge.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/card-skillbridge.svg"><img src="./assets/dark/card-skillbridge.svg" alt="SkillBridge" width="49%"></picture></a>
+<a href="https://github.com/EfeOrhan/chat-moderation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-chat-moderation.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/card-chat-moderation.svg"><img src="./assets/dark/card-chat-moderation.svg" alt="Real-time chat moderation" width="49%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/ErenACR17/swe307-stock-tracker">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-swe307-stock-tracker.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-swe307-stock-tracker.svg">
-  <img src="./assets/dark/card-swe307-stock-tracker.svg" alt="Inventory & order tracking" width="49%">
-</picture>
-</a>
-<a href="https://github.com/EfeOrhan/shuttle-prediction-project">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-shuttle-prediction.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/card-shuttle-prediction.svg">
-  <img src="./assets/dark/card-shuttle-prediction.svg" alt="Shuttle delay prediction" width="49%">
-</picture>
-</a>
+<a href="https://github.com/ErenACR17/swe307-stock-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-swe307-stock-tracker.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/card-swe307-stock-tracker.svg"><img src="./assets/dark/card-swe307-stock-tracker.svg" alt="Inventory & order tracking" width="49%"></picture></a>
+<a href="https://github.com/EfeOrhan/shuttle-prediction-project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-shuttle-prediction.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/card-shuttle-prediction.svg"><img src="./assets/dark/card-shuttle-prediction.svg" alt="Shuttle delay prediction" width="49%"></picture></a>
 </p>
 
 <br>
