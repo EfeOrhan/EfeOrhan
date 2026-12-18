@@ -35,34 +35,6 @@ $ git log --oneline --graph
 | **Frameworks & AI** | <img src="https://skillicons.dev/icons?i=pytorch,react,nodejs,express,prisma,postgres&theme=dark" height="40" alt="PyTorch, React, Node.js, Express, Prisma, PostgreSQL"> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm&theme=dark" height="40" alt="Git, GitHub, VS Code, PyCharm"> |
 
-## 🗂️ Projects
-
-### [SkillBridge](https://github.com/Nurasln/skillbridge)
-Explainable CV–job matching for students · *SWE015 – Large Language Models, team of 7*
-
-Ranks job postings for a CV with BM25, Sentence-BERT + FAISS and a cross-encoder reranker fused by RRF, and explains each match with the Gemini API.
-
-- **My role – Evaluation & Testing:** wrote the evaluation module (Hit@k, Recall@k, MRR, latency and API cost benchmarks) with unit tests, labelled part of the human gold test set, ran all measurements and wrote the results, limitations and failure analysis of the report.
-- **Tech:** `Python` `PyTorch` `Sentence-Transformers` `FAISS` `rank-bm25` `Gemini API` `Streamlit` `pytest`
-
-### [Small Business Inventory and Order Tracking](https://github.com/ErenACR17/swe307-stock-tracker)
-Stock, supplier and purchase-order tracking web app · *SWE307 – Software Systems Analysis and Design, team project*
-
-- **My role – Business Analyst:** problem definition, scope and stakeholders, fact-finding (survey), functional and non-functional requirements, use cases and user stories, literature review; fishbone and use case diagrams; demo data seed script and printable QR labels.
-- **Tech:** `React` `Node.js / Express` `Prisma` `PostgreSQL`
-
-### [Real-Time Chat Moderation](https://github.com/EfeOrhan/chat-moderation)
-Gaming-chat moderator that labels every message clean / offensive live on a CPU-only machine · *SWE015*
-
-- Model ladder from a rule baseline and TF-IDF + logistic regression to a fine-tuned BERT, dynamically **INT8-quantized** to stay within a **50 ms per message** budget; offensive messages are masked and response times logged.
-- **Tech:** `Python` `PyTorch` `BERT` `word2vec` `scikit-learn`
-
-### [Shuttle Delay Prediction](https://github.com/EfeOrhan/shuttle-prediction-project)
-Predicts real-time shuttle delays from live traffic, passenger density and route data.
-
-- Stores stops and routes in **FalkorDB**, pulls live traffic durations from the **Google Maps API** and combines traffic, structural and density-based delays into a predicted arrival time.
-- **Tech:** `Python` `FalkorDB` `Redis` `Google Maps API`
-
 ## 📊 GitHub Stats
 
 <picture>
@@ -71,12 +43,14 @@ Predicts real-time shuttle delays from live traffic, passenger density and route
   <img src="./assets/light/stats.svg" alt="Contributions, repositories, pull requests, followers, best streak and top languages" width="100%">
 </picture>
 
-<br><br>
+<br>
+
+### 👾 Contribution Arcade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/activity.svg">
-  <img src="./assets/light/activity.svg" alt="Contribution calendar and streaks" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EfeOrhan/EfeOrhan/arcade/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EfeOrhan/EfeOrhan/arcade/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/EfeOrhan/EfeOrhan/arcade/pacman-contribution-graph.svg" width="100%">
 </picture>
 
 ## 📫 Contact Me

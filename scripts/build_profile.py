@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the image parts of the EfeOrhan profile README (header banner, stats, streak, footer).
+"""Builds the image parts of the EfeOrhan profile README (header banner, stats, footer).
 All other README content is plain Markdown.
 
   python3 scripts/build_profile.py            # everything (header needs Pillow + scripts/avatar.png)
-  python3 scripts/build_profile.py --dynamic  # only stats + streak (stdlib only, used by the daily Action)
+  python3 scripts/build_profile.py --dynamic  # only stats (stdlib only, used by the daily Action)
 """
 import json, os, re, sys, urllib.request
 from datetime import date, timedelta
@@ -208,32 +208,6 @@ def build_stats(t, s, total, longest):
         b.append(txt(W - 4, y, f"{100*v/tot:.1f}%", t["dim"], 12, anchor="end"))
     return svg(W, base + 28, "".join(b))
 
-def build_activity(t, days, total, current, longest):
-    b = []
-    cell, gap = 12, 3
-    x0, y0 = 34, 22
-    if days:
-        start = days[0][0] - timedelta(days=(days[0][0].weekday() + 1) % 7)
-        lastm = None
-        for d, c, lvl in days:
-            wk, dow = (d - start).days // 7, (d.weekday() + 1) % 7
-            x, y = x0 + wk * (cell + gap), y0 + dow * (cell + gap)
-            fill = [t["empty"], t["l1"], t["l2"], t["l3"], t["acc"]][lvl]
-            b.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{fill}"/>')
-            if dow == 0 and d.month != lastm and d.day <= 7:
-                b.append(txt(x, y0 - 8, d.strftime("%b"), t["dim"], 10))
-                lastm = d.month
-    for i, lab in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-        b.append(txt(0, y0 + i * (cell + gap) + 10, lab, t["dim"], 10))
-    y = y0 + 7 * (cell + gap) + 28
-    items = [(f"{total:,}", "contributions this year"), (f"{current} day" + ("" if current == 1 else "s"), "current streak"),
-             (f"{longest} day" + ("" if longest == 1 else "s"), "longest streak")]
-    for i, (v, k) in enumerate(items):
-        x = i * 280
-        b.append(f'<rect x="{x}" y="{y-10}" width="9" height="9" rx="1" fill="{t["acc"]}"/>')
-        b.append(txt(x + 16, y - 1, v, t["text"], 13.5, 700))
-        b.append(txt(x + 16 + len(v) * 8.4 + 8, y - 1, k, t["dim"], 11.5))
-    return svg(W, y + 8, "".join(b))
 
 # ---------------------------------------------------------------- main
 def main():
@@ -244,7 +218,6 @@ def main():
     stats = fetch_stats()
     for name, t in THEMES.items():
         save(name, "stats.svg", build_stats(t, stats, total, longest))
-        save(name, "activity.svg", build_activity(t, days, total, current, longest))
         if not dynamic_only:
             save(name, "footer.svg", build_footer(t))
     if not dynamic_only:
